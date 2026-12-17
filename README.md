@@ -1,7 +1,7 @@
 # Roshni 
 ### BCA Student | Aspiring Full-Stack Developer
 
-# Hi, I'm Roshni Dubey 👋
+# Hi, I'm Roshni  👋
 
 ### BCA Student | Aspiring Full-Stack Developer
 

@@ -1,54 +1,83 @@
-# Roshni Dubey
+# Roshni 
 ### BCA Student | Aspiring Full-Stack Developer
 
-I am a Bachelor of Computer Applications (BCA) student at Amity University, focused on developing my technical expertise in software development and building practical, user-oriented applications.
+# Hi, I'm Roshni Dubey 👋
 
-My interests include web development, Python programming, problem-solving, and exploring technologies that support scalable and efficient digital solutions. I am continuously strengthening my programming fundamentals while working on projects that translate theoretical knowledge into practical experience.
+### BCA Student | Aspiring Full-Stack Developer
 
-## Technical Skills
+I'm a Bachelor of Computer Applications (BCA) student at Amity University Online, passionate about software development, web technologies, and building practical digital solutions.
 
-- **Web Development:** HTML, CSS
-- **Programming Languages:** Python
-- **Core Competencies:** Problem-Solving, Logical Thinking, Leadership
-- **Currently Learning:** JavaScript, Data Structures and Algorithms, Full-Stack Development
+I enjoy learning new technologies, solving programming problems, and turning ideas into useful applications. My goal is to grow as a Full-Stack Developer and build meaningful software projects.
 
-## Tools & Technologies
+## 🎓 Education
+- Bachelor of Computer Applications (BCA)
+- Amity University Online
+- 2026 – 2028
 
+## 💻 Technical Skills
+
+- **Frontend Development:** HTML, CSS, JavaScript, AngularJS
+- **Programming Language:** Python
+- **Version Control:** Git, GitHub
+- **Design & Editing:** Photo Editing
+- **Tools:** Visual Studio Code, Sublime Text
+- **Core Skills:** Problem Solving, Logical Thinking
+
+## 📚 Currently Learning
+- Advanced JavaScript
+- React.js
+- Data Structures and Algorithms (DSA)
+- Full-Stack Development
+
+
+## 🛠️ Tools & Technologies
 - Visual Studio Code
-- Sublime Text Editor
-- Git & GitHub
+- Sublime Text
+- Git
+- GitHub
 
-## Projects
+## 🚀 Projects
 
-**Python Calculator**
-- Developed a command-line calculator using Python.
-- Implemented basic arithmetic operations, including addition, subtraction, multiplication, and division.
-- Added input handling for invalid operators and division by zero.
+### 1. Expense Tracker
+A Python-based application designed to manage and track daily expenses.
 
-**Expense Tracker**
-- Python-based project focused on expense tracking.
-- 
-## Leadership Experience
+- Record expenses with date, category, description, and amount.
+- Store expense data using JSON.
+- Export expense records to CSV.
+- Built using Python.
 
-**House Vice Captain | Class XI**  
-**MJS Academy, Nandigram, Bharatkund, Ayodhya, Uttar Pradesh**  
-*Full Academic Year*
+**Repository:** [Expense Tracker](https://github.com/roshni-dubey/expense_tracker_project)
 
-- Coordinated school events, house activities, and inter-house competitions in collaboration with the fellow vice captain and house teachers.
-- Supported student coordination and encouraged participation in school activities and competitions.
-- Collaborated with teachers and student leaders to organize events and manage responsibilities throughout the academic year.
-- Strengthened communication, teamwork, organizational, and decision-making skills through practical leadership experience.
+### 2. Python Calculator
+A command-line calculator developed using Python.
 
-## Education
+- Performs addition, subtraction, multiplication, and division.
+- Handles invalid operators and division-by-zero cases.
+- Demonstrates basic Python programming and logical problem-solving.
 
-**Bachelor of Computer Applications (BCA)**  
-Amity University
+## 🏆 Leadership Experience
 
-## Professional Goals
+**House Vice Captain | Class XI**
 
-To develop strong software engineering fundamentals, contribute to meaningful projects, and grow into a full-stack developer capable of building reliable, maintainable, and user-focused applications.
+MJS Academy, Nandigram, Bharatkund, Ayodhya, Uttar Pradesh.
 
-## Connect
+- Developed leadership and teamwork skills.
+- Participated in school activities and responsibilities.
 
-- **GitHub:** [roshni-dubey](https://github.com/roshni-dubey)
-- **Linkdin:** https://www.linkedin.com/in/roshni-dubey-04479937a/?isSelfProfile=true
+
+## 🎯 Career Interests
+- Full-Stack Web Development
+- Software Engineering
+- AI-Powered Applications
+- Building Real-World Projects
+
+## 🤝 Connect With Me
+
+- 🌐 **Portfolio:** [Roshni Dubey Portfolio](https://roshni-dubey-portfolio.ai.studio)
+- 💼 **LinkedIn:** [Roshni Dubey](https://www.linkedin.com/in/roshni-dubey-04479937a/)
+- 💻 **GitHub:** [@roshni-dubey](https://github.com/roshni-dubey)
+
+---
+
+*Always learning, building, and improving.*
+
